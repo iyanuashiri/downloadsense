@@ -1,0 +1,16 @@
+data/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.spec
+downloadsense-chrome-*.zip
+.omni/
+.claude/
+.github/
+.cursor/
+.kiro/
+.agents/
+.env.omni
+.omni/collector.json
