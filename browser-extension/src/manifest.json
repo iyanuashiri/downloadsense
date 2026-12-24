@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "DownloadSense",
+  "version": "0.1.0",
+  "description": "Logs every download with source + plain-English risk (Binance-lesson MVP).",
+  "permissions": ["downloads", "storage"],
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "DownloadSense"
+  }
+}
