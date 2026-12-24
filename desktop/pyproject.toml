@@ -1,0 +1,18 @@
+[project]
+name = "downloadsense-desktop"
+version = "0.1.0"
+description = "DownloadSense desktop - self-contained Tkinter MVP (local-first)"
+readme = "README.md"
+authors = [
+    { name = "Iyanuoluwa Ajao", email = "ajaoiyanu@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pyinstaller>=6.22.3",
+    "watchdog",
+]
+
+[tool.pyinstaller]
+# Build a single-file exe for fellowship demo / end users:
+#   cd desktop && uv run pyinstaller --onefile --windowed --name DownloadSense app.py
+noconfirm = true
